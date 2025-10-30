@@ -190,7 +190,7 @@ package_gst-plugins-bad() {
         'nettle'
         'openal'
         'openh264'
-        'openjpeg2'
+        'openjpeg'
         'openssl'
         'opus'
         'orc'
